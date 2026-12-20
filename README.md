@@ -44,6 +44,45 @@ Ran Series 将模型架构与训练基础设施作为相互关联、但分别评
 
 ---
 
+## Experimental Environment & Hardware Configuration / 实验环境与硬件配置
+
+Ran Series includes engineering validation on an AMD Radeon RX 6700 XT platform using a native C++/HIP software stack. The hardware and software details below describe the documented validation environment; they should not be interpreted as proof that every historical benchmark used an identical configuration.
+
+Ran Series 已在 AMD Radeon RX 6700 XT 平台上开展原生 C++/HIP 工程验证。以下硬件与软件信息描述的是已有记录支持的验证环境，不应理解为所有历史基准测试均使用完全相同的配置。
+
+### Hardware / 硬件配置
+
+| Component / 组件 | Documented configuration / 已记录配置 |
+|---|---|
+| GPU | AMD Radeon RX 6700 XT |
+| GPU architecture / GPU 架构 | AMD RDNA 2 |
+| VRAM / 显存 | 12 GB GDDR6 |
+
+CPU model, system-memory capacity, and other host-platform details are intentionally omitted here because the reviewed benchmark records do not establish one identical configuration for every reported experiment.
+
+由于目前审阅的基准记录不足以证明所有实验均使用同一套 CPU、系统内存及主机平台配置，因此暂不在此统一填写这些信息。
+
+### Software stack / 软件环境
+
+| Component / 组件 | Documented configuration / 已记录配置 |
+|---|---|
+| Operating system / 操作系统 | Windows 11 |
+| Programming language / 编程语言 | C++ |
+| GPU compute interface / GPU 计算接口 | HIP |
+| Driver, runtime and compiler versions / 驱动、运行时与编译器版本 | Reported per experiment where available / 按各实验记录分别注明 |
+
+### Benchmark interpretation / 基准测试说明
+
+Published throughput, dispatch, numerical-validation and recovery results must be read together with their individual experiment conditions. GPU model alone is not sufficient to reproduce a result: driver/runtime versions, compiler settings, workload shape, precision, batch size and host configuration can all affect measured performance.
+
+公开的吞吐量、派发、数值验证与恢复结果，均应结合各自实验条件理解。仅凭 GPU 型号不足以复现实验结果；驱动与运行时版本、编译参数、工作负载形状、数值精度、Batch Size 及主机配置都可能影响测量结果。
+
+The RX 6700 XT entry documents a tested development platform, not a universal hardware-compatibility claim or a guarantee of identical performance on other systems.
+
+RX 6700 XT 条目用于说明已有测试记录支持的研发平台，不代表对所有硬件的普遍兼容性声明，也不保证其他系统能够获得相同性能。
+
+---
+
 ## 1. Training infrastructure performance / 训练基础设施性能
 
 ### Reported throughput / 已报告吞吐量
