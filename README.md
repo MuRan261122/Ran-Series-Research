@@ -54,6 +54,7 @@ Ran Series 已在 AMD Radeon RX 6700 XT 平台上开展原生 C++/HIP 工程验�
 
 | Component / 组件 | Documented configuration / 已记录配置 |
 |---|---|
+| CPU | Intel Core i5 14490F/14600KF|
 | GPU | AMD Radeon RX 6700 XT |
 | GPU architecture / GPU 架构 | AMD RDNA 2 |
 | VRAM / 显存 | 12 GB GDDR6 |
