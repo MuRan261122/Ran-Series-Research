@@ -54,14 +54,15 @@ Ran Series 已在 AMD Radeon RX 6700 XT 平台上开展原生 C++/HIP 工程验�
 
 | Component / 组件 | Documented configuration / 已记录配置 |
 |---|---|
-| CPU | Intel Core i5 14490F/14600KF|
+| CPU (post-upgrade runs) / CPU（升级后测试） | Intel Core i5-14600KF |
+| Earlier CPU / 前期 CPU | Intel Core i5-14490F (used through Round 38) / 使用至第 38 轮 |
 | GPU | AMD Radeon RX 6700 XT |
 | GPU architecture / GPU 架构 | AMD RDNA 2 |
 | VRAM / 显存 | 12 GB GDDR6 |
 
-CPU model, system-memory capacity, and other host-platform details are intentionally omitted here because the reviewed benchmark records do not establish one identical configuration for every reported experiment.
+The hardware record documents a CPU transition: the earlier run series used an Intel Core i5-14490F through Round 38; subsequent same-week 16-thread testing was performed after replacement with an Intel Core i5-14600KF. Later benchmark figures should be associated with the post-upgrade platform only where their run logs confirm that configuration.
 
-由于目前审阅的基准记录不足以证明所有实验均使用同一套 CPU、系统内存及主机平台配置，因此暂不在此统一填写这些信息。
+硬件记录显示 CPU 曾发生更换：前期实验使用 Intel Core i5-14490F，持续至第 38 轮；更换为 Intel Core i5-14600KF 后，同周进行了相同 16 线程条件下的测试。后续基准数据仅在对应运行日志确认配置时，才归入升级后的平台。
 
 ### Software stack / 软件环境
 
